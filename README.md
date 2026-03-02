@@ -1,0 +1,2 @@
+# code
+armstrong number
